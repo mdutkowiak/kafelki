@@ -1,0 +1,13 @@
+{
+    "sql_folder": "",
+    "images_folder": "",
+    "categories": {
+        "1": "Owoce",
+        "2": "Warzywa",
+        "3": "Odpiek",
+        "4": "Gabaryty",
+        "5": "Cukierki",
+        "6": "Woda",
+        "12": "Piekarnia"
+    }
+}

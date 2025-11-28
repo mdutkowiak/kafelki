@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Application specific
+ocr_cache.json
+app_log.txt
+*.log
+
+# Temporary files
+*.tmp
+~*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Cache
+*.cache
